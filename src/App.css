@@ -1,0 +1,293 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background: #f1f5f9;
+  color: #0f172a;
+  transition: 0.3s;
+}
+
+.app.dark {
+  background: #131417;
+  color: #f1f5f9;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 30px;
+  background: #ffffff;
+  color: #444;
+  border-bottom: 1px solid gainsboro;
+}
+
+.nav-link a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #353535;
+}
+.app.dark .navbar {
+  background: #191a1c;
+  color: white;
+  border-bottom: 1px solid rgb(34, 31, 31);
+}
+
+.app.dark .nav-link a {
+  color: #dcd8d8;
+}
+
+.role-change{
+  display: flex;
+  gap: 10px;
+}
+.role-change button{
+  font-size: 12px;
+  padding: 5px;
+  border: none;
+  background: transparent;
+  border: 0.1px solid rgba(128, 128, 128, 0.397);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.app.dark .role-change button{
+  color: #d8dada;
+}
+.dashboard {
+  padding: 20px;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.card.balance p{
+  color: #3b82f6;
+}
+.card.income p{
+  color:  #22c55e;
+}
+.card.expense p{
+  color: #ef4444;
+}
+
+.card h3 {
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.app.dark .card {
+  background: #1e2228;
+  color: white;
+}
+
+.app.dark .chart-container {
+  background: #1e2228;
+}
+
+.transactions {
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.controls input,
+.controls select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.form input,
+.form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form button {
+  padding: 8px 14px;
+  border: none;
+  background: #38bdf8;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form button:hover {
+  opacity: 0.8;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #f1f5f9;
+  text-align: left;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #f9fafb;
+}
+
+td button {
+  padding: 6px 10px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.app.dark .transactions {
+  color: white;
+}
+
+.app.dark table {
+  background: #1e2228;
+}
+
+.app.dark th {
+  background: #2b2f34;
+}
+
+.app.dark td {
+  border-color: #293138;
+}
+
+.app.dark tr:hover {
+  background: #334155;
+}
+
+.app.dark input,
+.app.dark select {
+  background: #1e293b;
+  color: white;
+  border: 1px solid #475569;
+}
+
+.insights {
+  padding: 20px;
+}
+
+.insights-summary {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.insights-summary p {
+  flex: 1;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.monthly-section,
+.category-section {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.monthly-section p,
+.category-section p {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.monthly-section p:last-child,
+.category-section p:last-child {
+  border-bottom: none;
+}
+
+.app.dark .insights-summary p,
+.app.dark .monthly-section,
+.app.dark .category-section {
+  background: #1e2228;
+}
+
+.app.dark .monthly-section p,
+.app.dark .category-section p {
+  border-color: #2e343d;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .form {
+    flex-direction: column;
+  }
+
+  .insights-summary {
+    flex-direction: column;
+  }
+}
